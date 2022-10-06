@@ -1,8 +1,23 @@
 Welcome to the HybridizationWaveforms wiki!
 
+## Source of error
+![Poster_CompareWithError](https://user-images.githubusercontent.com/55944808/194223378-6d4a7e70-4903-4e39-8a8f-22b299287a7e.png)
+# Precessing systems:
+![error](https://user-images.githubusercontent.com/55944808/194223479-31df4306-9ed7-412e-9312-66b156e8f193.png)
+2PN truncation of spin-asymmetric memory terms.
+# Spin-aligned systems:
+Unknown yet.
+
+## Improvement from PN parameters and BMS frame fixing
+![Poster_BMSEx](https://user-images.githubusercontent.com/55944808/194223285-5c0dd1f6-a80c-4487-bfdf-a543a77396e3.png)
+
 ## BMS frame & PN parameters fixing convergence
 ![hybridOIter1](https://user-images.githubusercontent.com/55944808/194222261-0b0c946e-9b66-473a-9ad8-4a7f9957821d.png)
 ![hybridOIter2](https://user-images.githubusercontent.com/55944808/194222268-d86c12c1-55f8-4b2a-a766-e7c6ac940846.png)
+
+## PN validity
+![hybridOptStart](https://user-images.githubusercontent.com/55944808/194222976-55356ce6-ff3c-427f-99ed-1e1d5db9a5ed.png)
+![PNValidity](https://user-images.githubusercontent.com/55944808/194223166-78ce0f16-1170-48e2-ae0e-ac36070012d5.png)
 
 ## PN convergence tests
 ![hybridOPNOrder](https://user-images.githubusercontent.com/55944808/194221674-b29e13b7-9738-467e-aef2-7af91f2bc789.png)
@@ -27,11 +42,10 @@ The last figure is result for PN-NR alignment, the dotted lines are epsilon in l
 ![hybridO_spinzRotz](https://user-images.githubusercontent.com/55944808/194221283-14065819-8d83-4149-a7ff-92c235f459a9.png)
 ![hybridO_SpinTime](https://user-images.githubusercontent.com/55944808/194221298-bbd107bc-b5f0-49f6-858a-ff42bd7c3b22.png)
 
-## Angular 
+## Angular velocity oscillation in supperrest frame
 ![hybridCheckOmegaCCE](https://user-images.githubusercontent.com/55944808/194221589-d34eb7be-cefe-4ac0-aeb1-fb9491eff6be.png)
-velocity oscillation in supperrest frame
 
 ## Other tries
-Particle swarms: slow, and the tolerance is high.
-Least squares: slow because of narrow valley.
-Use difference in chi, omega, amplitude as cost functions: not robust, fine tuning.
+#Particle swarms: slow, and the tolerance is high.
+#Least squares: slow because of narrow valley.
+#Use difference in chi, omega, amplitude as cost functions: not robust, fine tuning.
