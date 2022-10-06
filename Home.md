@@ -16,7 +16,7 @@ Unknown yet.
 ![hybridOIter1](https://user-images.githubusercontent.com/55944808/194222261-0b0c946e-9b66-473a-9ad8-4a7f9957821d.png)
 ![hybridOIter2](https://user-images.githubusercontent.com/55944808/194222268-d86c12c1-55f8-4b2a-a766-e7c6ac940846.png)
 
-# PN validity
+# PN validity and choice of matching window
 ![hybridOptStart](https://user-images.githubusercontent.com/55944808/194222976-55356ce6-ff3c-427f-99ed-1e1d5db9a5ed.png)
 ![PNValidity](https://user-images.githubusercontent.com/55944808/194223166-78ce0f16-1170-48e2-ae0e-ac36070012d5.png)
 
