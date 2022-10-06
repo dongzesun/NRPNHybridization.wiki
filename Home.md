@@ -47,6 +47,8 @@ The last figure is result for PN-NR alignment, the dotted lines are epsilon in l
 ![hybridCheckOmegaCCE](https://user-images.githubusercontent.com/55944808/194221589-d34eb7be-cefe-4ac0-aeb1-fb9491eff6be.png)
 
 # Other tries
-## Particle swarms: slow, and the tolerance is high.
-## Least squares: slow because of narrow valley.
-## Use difference in chi, omega, amplitude as cost functions: not robust, fine tuning.
+Particle swarms: slow, and the tolerance is high.
+
+Least squares: slow because of narrow valley.
+
+Use difference in chi, omega, amplitude as cost functions: not robust, fine tuning.
