@@ -4,6 +4,7 @@ Welcome to the HybridizationWaveforms wiki!
 ![Poster_CompareWithError](https://user-images.githubusercontent.com/55944808/194223378-6d4a7e70-4903-4e39-8a8f-22b299287a7e.png)
 ## Precessing systems:
 ![error](https://user-images.githubusercontent.com/55944808/194223479-31df4306-9ed7-412e-9312-66b156e8f193.png)
+
 2PN truncation of spin-asymmetric memory terms.
 ## Spin-aligned systems:
 Unknown yet.
@@ -47,5 +48,7 @@ The last figure is result for PN-NR alignment, the dotted lines are epsilon in l
 
 # Other tries
 ##Particle swarms: slow, and the tolerance is high.
+
 ##Least squares: slow because of narrow valley.
+
 ##Use difference in chi, omega, amplitude as cost functions: not robust, fine tuning.
