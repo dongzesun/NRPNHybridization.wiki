@@ -1,5 +1,12 @@
 Welcome to the HybridizationWaveforms wiki!
 
+# Questions
+How to choose matching window? -- The angular velocity in matching window should not exceed 0.014 to avoid PN failure, and is recommended to include at least one precessing period to obtain accurate spin parameters.
+
+What is the source of error? -- The error of precessing systems come from 2PN truncation of spin-asymmetric memory terms. And the dominate error
+of spin-aligned systems also comes from the error of PN.
+
+What is the required Cauchy level for NR waveforms? -- Level 2 is good enough for current PN accuracy.
 # Source of error
 ![Poster_CompareWithError](https://user-images.githubusercontent.com/55944808/194223378-6d4a7e70-4903-4e39-8a8f-22b299287a7e.png)
 For NR-PN alignments, we fixed PN parameters and BMS frames. For NR-NR alignments, map the lower lev waveforms to the BMS frame of higher lev waveforms.
