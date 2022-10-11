@@ -2,14 +2,13 @@ Welcome to the HybridizationWaveforms wiki!
 
 # Source of error
 ![Poster_CompareWithError](https://user-images.githubusercontent.com/55944808/194223378-6d4a7e70-4903-4e39-8a8f-22b299287a7e.png)
-For NR-PN alignments, fixed PN parameters and BMS frames. For NR-NR alignments, map the lower lev waveforms to the BMS frame of higher lev waveforms.
+For NR-PN alignments, we fixed PN parameters and BMS frames. For NR-NR alignments, map the lower lev waveforms to the BMS frame of higher lev waveforms.
 ## Precessing systems:
 ![error](https://user-images.githubusercontent.com/55944808/194223479-31df4306-9ed7-412e-9312-66b156e8f193.png)
-
-2PN truncation of spin-asymmetric memory terms.
+The error comes from 2PN truncation of spin-asymmetric memory terms. For results in PN BMS frame, we set the m=0 modes to be zero in the corotating frame, and then find PN parameters using other modes. While in superrest frame, we use all modes to find PN parameters.
 ## Spin-aligned systems:
 ![hybridOptStart](https://user-images.githubusercontent.com/55944808/194978075-2343bfa0-aa7d-4cbc-bd45-1f1cf8278863.png)
-
+For NR-PN alignments, we fixed PN parameters and BMS frames. For PN-PN comparison, we only optimize over PN parameters.
 # Improvement from PN parameters and BMS frame fixing
 ![Poster_BMSEx](https://user-images.githubusercontent.com/55944808/194223285-5c0dd1f6-a80c-4487-bfdf-a543a77396e3.png)
 
