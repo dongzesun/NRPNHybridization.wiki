@@ -7,7 +7,7 @@ Welcome to the HybridizationWaveforms wiki!
 
 2PN truncation of spin-asymmetric memory terms.
 ## Spin-aligned systems:
-![hybridOptStart](https://user-images.githubusercontent.com/55944808/194299537-928a7e67-1699-4b52-90cc-dd516c1e1899.png)
+![hybridOptStart](https://user-images.githubusercontent.com/55944808/194978075-2343bfa0-aa7d-4cbc-bd45-1f1cf8278863.png)
 
 # Improvement from PN parameters and BMS frame fixing
 ![Poster_BMSEx](https://user-images.githubusercontent.com/55944808/194223285-5c0dd1f6-a80c-4487-bfdf-a543a77396e3.png)
