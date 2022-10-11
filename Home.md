@@ -12,6 +12,7 @@ What is the required Cauchy level for NR waveforms? -- Level 2 is good enough fo
 For NR-PN alignments, we fixed PN parameters and BMS frames. For NR-NR alignments, map the lower lev waveforms to the BMS frame of higher lev waveforms.
 ## Precessing systems:
 ![error](https://user-images.githubusercontent.com/55944808/194223479-31df4306-9ed7-412e-9312-66b156e8f193.png)
+
 The error comes from 2PN truncation of spin-asymmetric memory terms. For results in PN BMS frame, we set the m=0 modes to be zero in the corotating frame, and then find PN parameters using other modes. While in superrest frame, we use all modes to find PN parameters.
 ## Spin-aligned systems:
 ![hybridOptStart](https://user-images.githubusercontent.com/55944808/194978075-2343bfa0-aa7d-4cbc-bd45-1f1cf8278863.png)
