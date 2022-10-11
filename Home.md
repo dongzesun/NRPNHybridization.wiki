@@ -17,6 +17,8 @@ The error comes from 2PN truncation of spin-asymmetric memory terms. For results
 ## Spin-aligned systems:
 ![hybridOptStart](https://user-images.githubusercontent.com/55944808/194978075-2343bfa0-aa7d-4cbc-bd45-1f1cf8278863.png)
 For NR-PN alignments, we fixed PN parameters and BMS frames. For PN-PN comparison, we only optimize over PN parameters.
+
+The error could come from difference between PN and NR, eccentricity of NR system, intrinsic error of CCE (compared with CCM), error of BMS frame mapping, or freedom from generalized BMS group.
 # Improvement from PN parameters and BMS frame fixing
 ![Poster_BMSEx](https://user-images.githubusercontent.com/55944808/194223285-5c0dd1f6-a80c-4487-bfdf-a543a77396e3.png)
 
