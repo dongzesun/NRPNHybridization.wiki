@@ -2,6 +2,7 @@ Welcome to the HybridizationWaveforms wiki!
 
 # Source of error
 ![Poster_CompareWithError](https://user-images.githubusercontent.com/55944808/194223378-6d4a7e70-4903-4e39-8a8f-22b299287a7e.png)
+For NR-PN alignments, fixed PN parameters and BMS frames. For NR-NR alignments, map the lower lev waveforms to the BMS frame of higher lev waveforms.
 ## Precessing systems:
 ![error](https://user-images.githubusercontent.com/55944808/194223479-31df4306-9ed7-412e-9312-66b156e8f193.png)
 
